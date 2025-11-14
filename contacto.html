@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ficha personal | Contacto</title>
+    <link rel="stylesheet" href="estilos.css">
+    <script defer src="scripts.js"></script>
+</head>
+
+<body>
+    <header>
+        <h1>Ficha personal</h1>
+        <h2>Perfil de estudiante</h2>
+        <button id="modoToggle">🌙</button>
+    </header>
+
+    <main>
+        <section class="perfil">
+            <img class="avatar" src="foto.jpeg" alt="Foto del estudiante">
+
+            <div class="perfil-contenido">
+                <h1 class="nombre-estudiante">Manuel Alejandro Vassallo</h1>
+
+                <nav class="menu">
+                    <ul>
+                        <li><a href="index.html">HOME</a></li>
+                        <li><a href="https://mvassallo-uade.github.io/desarrollo-web-13590-local-comercial/" target="_blank">Local Com</a></li>
+                        <li><a href="https://mvassallo-uade.github.io/desarrollo-web-13590-fanpage/" target="_blank">Fan Page</a></li>
+                        <li><a href="contacto.html">Contacto</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </section>
+
+        <section class="formulario">
+            <h3>Contacto</h3>
+            <form>
+                <div>
+                    <label for="nombre">Nombre Completo</label>
+                    <input id="nombre" name="nombre" type="text" required>
+                </div>
+                <div>
+                    <label for="email">Email</label>
+                    <input id="email" name="email" type="email" required>
+                </div>
+                <div>
+                    <label for="mensaje">Comentarios</label>
+                    <textarea id="mensaje" name="mensaje" rows="4" required></textarea>
+                </div>
+                <button type="submit">Enviar</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2025 Todos los derechos reservados</p>
+        <a href="https://github.com/mvassallo-uade/desarrollo-web-13590-parcial" target="_blank">Ver en Github</a>
+    </footer>
+</body>
+
+</html>
